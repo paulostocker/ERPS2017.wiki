@@ -1,7 +1,7 @@
 ## Sistema Acadêmico
 
 ### Cadastros
-[Template CDU](https://github.com/paulostocker/ERPS2017/wiki/Home)
+[Caso de uso Template](https://github.com/paulostocker/ERPS2017/wiki/Home)
 
 ### Financeiro
 ### Acadêmico
