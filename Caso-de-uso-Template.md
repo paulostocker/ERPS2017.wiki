@@ -4,11 +4,11 @@
 
 (Nome)
 
-DESCRIÇÃO
+## DESCRIÇÃO
 
 (Descrição)
 
-ATORES
+## ATORES
 
 Funcionário da secretaria
 Funcionário do departamento
@@ -16,28 +16,28 @@ Gerência financeira
 Caixa
 Professor
 Aluno
-PRÉ-CONDIÇÕES
+## PRÉ-CONDIÇÕES
 
 (Pré-condições 1)
-FLUXO BÁSICO
+## FLUXO BÁSICO
 
 (Passo 1)
 (Passo 2)
 (Passo 3)
-FLUXO ALTERNATIVOS
+## FLUXO ALTERNATIVOS
 
 (Fluxo alternativo)
 
 (Passo 1)
 (Passo 2)
 (Passo 3)
-ESTRUTURA DE DADOS
+## ESTRUTURA DE DADOS
 
 (Estrutura)
 
 (Campo 1)
 (Campo 2)
 (Campo 3)
-REGRAS DE NEGÓCIO
+## REGRAS DE NEGÓCIO
 
 (RN1) (Regra de negócio 1)
