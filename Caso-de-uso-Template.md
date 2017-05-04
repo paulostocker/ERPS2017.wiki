@@ -1,31 +1,43 @@
-# TITLE
+# TÍTULO
 
-### NAME
-{name}
+## NOME
 
-### DESCRIPTION
-{description}
+(Nome)
 
-### ACTORS
-**Actors**
-1. {actor1}
-2. {actor2}
-3. {actor3}
+DESCRIÇÃO
 
-### PRECONDITIONS
-**Preconditions**
-1. {Precondition1}
-2. {Precondition2}
-3. {Precondition3}
+(Descrição)
 
-### MAIN PATH
-**Preconditions**
-1. {Precondition1}
-2. {Precondition2}
-3. {Precondition3}
+ATORES
 
-### ALTERNATIVE PATH's
+Funcionário da secretaria
+Funcionário do departamento
+Gerência financeira
+Caixa
+Professor
+Aluno
+PRÉ-CONDIÇÕES
 
-### DATA STRUCTURE
+(Pré-condições 1)
+FLUXO BÁSICO
 
-### BUSINESS LAYOUT LAYER
+(Passo 1)
+(Passo 2)
+(Passo 3)
+FLUXO ALTERNATIVOS
+
+(Fluxo alternativo)
+
+(Passo 1)
+(Passo 2)
+(Passo 3)
+ESTRUTURA DE DADOS
+
+(Estrutura)
+
+(Campo 1)
+(Campo 2)
+(Campo 3)
+REGRAS DE NEGÓCIO
+
+(RN1) (Regra de negócio 1)
