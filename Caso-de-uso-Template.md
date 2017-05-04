@@ -9,13 +9,8 @@
 (Descrição)
 
 ## ATORES
-
-Funcionário da secretaria
-Funcionário do departamento
-Gerência financeira
-Caixa
-Professor
-Aluno
+(ator1)
+(ator2)
 ## PRÉ-CONDIÇÕES
 
 (Pré-condições 1)
