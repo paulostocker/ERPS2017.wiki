@@ -9,7 +9,9 @@
 (Descrição)
 
 ## ATORES
+
 (ator1)
+
 (ator2)
 ## PRÉ-CONDIÇÕES
 
@@ -17,21 +19,27 @@
 ## FLUXO BÁSICO
 
 (Passo 1)
+
 (Passo 2)
+
 (Passo 3)
 ## FLUXO ALTERNATIVOS
 
 (Fluxo alternativo)
 
 (Passo 1)
+
 (Passo 2)
+
 (Passo 3)
 ## ESTRUTURA DE DADOS
 
 (Estrutura)
 
 (Campo 1)
+
 (Campo 2)
+
 (Campo 3)
 ## REGRAS DE NEGÓCIO
 
