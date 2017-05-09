@@ -43,4 +43,7 @@
 5. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
-(#RN1) (Regra de negócio 1)
+
+[[#asas|#RN1]]
+
+(#asas) (Regra de negócio 1)
