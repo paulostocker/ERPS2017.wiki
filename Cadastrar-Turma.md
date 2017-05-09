@@ -21,7 +21,7 @@
 - Usuário seleciona a opção incluir
 - Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
 - Usuário preenche todos os campos e clica em salvar
-- Sistema valida as informações de acordo com as regras: [RN1](#regras-de-negocio), [RN2](#RN2)
+- Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio), [RN2](#regras-de-neg%C3%93cio)
 - Sistema exibe mensagem de sucesso turma salva com sucesso 
 
 ### FLUXO ALTERNATIVOS
@@ -43,7 +43,4 @@
 5. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
-
-[[#asas|#RN1]]
-
-(#asas) (Regra de negócio 1)
+1. RN1 : 
