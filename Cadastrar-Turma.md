@@ -16,8 +16,8 @@
 - Cadastro de disciplina
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de turmas
-2. Sistema exibe turmas já cadastradas
+1 - Usuário acessa o cadastro de turmas
+2 - Sistema exibe turmas já cadastradas
 3. Usuário seleciona a opção incluir
 4. Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
 5. Usuário preenche todos os campos e clica em salvar
