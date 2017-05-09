@@ -21,7 +21,7 @@
 - Usuário seleciona a opção incluir
 - Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
 - Usuário preenche todos os campos e clica em salvar
-- Sistema valida as informações de acordo com as regras: RN1, RN2
+- Sistema valida as informações de acordo com as regras: [RN1](#RN1), [RN2](#RN2)
 - Sistema exibe mensagem de sucesso turma salva com sucesso 
 
 ### FLUXO ALTERNATIVOS
