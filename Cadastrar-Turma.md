@@ -1,10 +1,11 @@
 # TÍTULO
+Turmas
 
 ## NOME
-
-(Nome)
+Turmas
 
 ### DESCRIÇÃO
+Turmas
 
 (Descrição)
 
@@ -43,4 +44,7 @@
 5. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
-1. RN1 : 
+(**RN1**) Validar o nome da turma:
+- O sistema não deve cadastrar turma se já existir uma com o mesmo nome
+(**RN1**) Validar :
+
