@@ -4,7 +4,7 @@
 
 (Nome)
 
-## DESCRIÇÃO
+### DESCRIÇÃO
 
 (Descrição)
 
@@ -24,7 +24,7 @@
 - Sistema valida as informações de acordo com as regras: RN1, RN2
 - Sistema exibe mensagem de sucesso turma salva com sucesso 
 
-## FLUXO ALTERNATIVOS
+### FLUXO ALTERNATIVOS
 
 (Fluxo alternativo)
 
@@ -42,6 +42,6 @@
 4. DISCIPLINA
 5. ANO LETIVO
 
-## REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 (RN1) (Regra de negócio 1)
