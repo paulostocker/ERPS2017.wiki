@@ -43,5 +43,5 @@
 5. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
-[[my internal link|internal-ref]]
+[[#RN1|#RN1]]
 (#RN1) (Regra de negócio 1)
