@@ -9,7 +9,8 @@
 (Descrição)
 
 ### ATORES
-- 1. Secretária
+1. Secretária
+
 ### PRÉ-CONDIÇÕES
 - Cadastro de curso
 - Cadastro de disciplina
