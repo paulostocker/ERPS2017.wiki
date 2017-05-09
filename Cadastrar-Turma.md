@@ -8,11 +8,8 @@
 
 (Descrição)
 
-## ATORES
-
-(ator1)
-
-(ator2)
+### ATORES
+- 1. Secretária
 ### PRÉ-CONDIÇÕES
 - Cadastro de curso
 - Cadastro de disciplina
