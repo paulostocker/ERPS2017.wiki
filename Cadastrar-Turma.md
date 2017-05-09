@@ -13,9 +13,10 @@
 (ator1)
 
 (ator2)
-## PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
+- Cadastro de curso
+- Cadastro de disciplina
 
-(Pré-condições 1)
 ## FLUXO BÁSICO
 
 (Passo 1)
