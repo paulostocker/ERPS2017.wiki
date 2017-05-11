@@ -1,14 +1,6 @@
 ## Sistema Acadêmico
 
 ### Cadastros
-[Caso de uso Template](https://github.com/paulostocker/ERPS2017/wiki/Caso-de-uso-Template)
-
-### Financeiro
-### Acadêmico
-### Relatório
-
-
-### Cadastros
 
 - [Cadastrar disciplina]()
 - [Cadastrar professor]()
@@ -25,20 +17,21 @@
 - [Consultar notas]()
 - [Consultar agenda das avaliações]()
 - [Agendar avaliação]()
-- [Financeiro]()
+### Financeiro
 
-Gerar mensalidade
-Imprimir carnê
-Enviar carnê por e-mail
-Consolidar extrato bancário
-Cancelar mensalidade
-Efetuar pagamento de mensalidade
-Imprimir recibo de pagamento
-Negociar mensalidade em atraso
-Consultar extrato financeiro
-Relatórios
+- [Gerar mensalidade]()
+- [Imprimir carnê]()
+- [Enviar carnê por e-mail]()
+- [Consolidar extrato bancário]()
+- [Cancelar mensalidade]()
+- [Efetuar pagamento de mensalidade]()
+- [Imprimir recibo de pagamento]()
+- [Negociar mensalidade em atraso]()
+- [Consultar extrato financeiro]()
 
-Ficha financeira do aluno
-Ficha acadêmica do aluno
-Relação de alunos por turma
-Extrato financeiro de mensalidades
+### Relatórios
+
+- [Ficha financeira do aluno]()
+- [Ficha acadêmica do aluno]()
+- [Relação de alunos por turma]()
+- [Extrato financeiro de mensalidades]()
