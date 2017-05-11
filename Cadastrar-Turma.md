@@ -6,7 +6,7 @@ Efetuar o cadastro de turmas no sistema
 1. Secretária
 
 ### PRÉ-CONDIÇÕES
-* Cadastro de curso
+- Cadastro de curso
 - Cadastro de disciplina
 
 ### FLUXO PRINCIPAL
