@@ -10,22 +10,22 @@
 
 ### Cadastros
 
-[Cadastrar disciplina]
-[Cadastrar professor]
-[Cadastrar aluno]
-[Cadastrar responsável]
+[Cadastrar disciplina]()
+[Cadastrar professor]()
+[Cadastrar aluno]()
+[Cadastrar responsável]()
 [Cadastrar turma](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Turma)
 
 ### Acadêmico
 
-Enturmar aluno
-Transferir aluno
-Digitar notas das avaliações
-Digitar notas dos trabalhos
-Consultar notas
-Consultar agenda das avaliações
-Agendar avaliação
-Financeiro
+[Enturmar aluno]()
+[Transferir aluno]()
+[Digitar notas das avaliações]()
+[Digitar notas dos trabalhos]()
+[Consultar notas]()
+[Consultar agenda das avaliações]()
+[Agendar avaliação]()
+[Financeiro]()
 
 Gerar mensalidade
 Imprimir carnê
