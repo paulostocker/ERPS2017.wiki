@@ -1,19 +1,12 @@
-# TÍTULO
-Turmas
-
-## NOME
-Turmas
 
 ### DESCRIÇÃO
-Turmas
-
-(Descrição)
+Efetuar o cadastro de turmas no sistema
 
 ### ATORES
 1. Secretária
 
 ### PRÉ-CONDIÇÕES
-- Cadastro de curso
+* Cadastro de curso
 - Cadastro de disciplina
 
 ### FLUXO PRINCIPAL
