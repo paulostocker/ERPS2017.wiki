@@ -14,13 +14,13 @@ Efetuar o cadastro de turmas no sistema
 
 ### FLUXO PRINCIPAL
 ---
-- Usuário acessa o cadastro de turmas
-- Sistema exibe turmas já cadastradas
-- Usuário seleciona a opção incluir
-- Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
-- Usuário preenche todos os campos e clica em salvar
-- Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio), [RN2](#regras-de-neg%C3%93cio)
-- Sistema exibe mensagem de sucesso turma salva com sucesso 
+- 1. Usuário acessa o cadastro de turmas
+- 2. Sistema exibe turmas já cadastradas
+- 3. Usuário seleciona a opção incluir
+- 4. Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
+- 5. Usuário preenche todos os campos e clica em salvar
+- 6. Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio), [RN2](#regras-de-neg%C3%93cio)
+- 7. Sistema exibe mensagem de sucesso turma salva com sucesso 
 
 ### FLUXO ALTERNATIVOS
 ---
