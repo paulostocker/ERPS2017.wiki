@@ -13,17 +13,15 @@ Efetuar o cadastro de turmas no sistema
 - Cadastro de disciplina
 
 ### FLUXO PRINCIPAL
----
-- 1. Usuário acessa o cadastro de turmas
-- 2. Sistema exibe turmas já cadastradas
-- 3. Usuário seleciona a opção incluir
-- 4. Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
-- 5. Usuário preenche todos os campos e clica em salvar
-- 6. Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio), [RN2](#regras-de-neg%C3%93cio)
-- 7. Sistema exibe mensagem de sucesso turma salva com sucesso 
+1. Usuário acessa o cadastro de turmas
+2. Sistema exibe turmas já cadastradas
+3. Usuário seleciona a opção incluir
+4. Sistema abre a tela de inclusão com os campos: NOME, TURNO, CURSO, DISCIPLINA, ANO LETIVO
+5. Usuário preenche todos os campos e clica em salvar
+6. Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio), [RN2](#regras-de-neg%C3%93cio)
+7. Sistema exibe mensagem de sucesso turma salva com sucesso
 
-### FLUXO ALTERNATIVOS
----
+### FLUXO ALTERNATIVO
 (Fluxo alternativo)
 
 (Passo 1)
@@ -32,7 +30,6 @@ Efetuar o cadastro de turmas no sistema
 
 (Passo 3)
 ### ESTRUTURA DE DADOS
----
 **TURMA**
 1. NOME
 2. TURNO
@@ -41,8 +38,10 @@ Efetuar o cadastro de turmas no sistema
 5. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
----
+
 (**RN1**) Validar o nome da turma:
 - O sistema não deve cadastrar turma se já existir uma com o mesmo nome
-(**RN1**) Validar :
+
+(**RN2**) Validar a duplicidade de curso/ano/disciplina:
+- O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
 
