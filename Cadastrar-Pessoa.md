@@ -17,30 +17,24 @@ Efetuar o cadastro de pessoas no sistema
 3. Usuário seleciona a opção incluir
 4. Sistema abre a tela de inclusão com os campos: NOME, SEXO, DTNASCIMENTO, CPF, RG
 5. Usuário preenche todos os campos e clica em salvar
-6. Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio), [RN2](#regras-de-neg%C3%93cio)
+6. Sistema valida as informações de acordo com as regras: [RN1](#regras-de-neg%C3%93cio)
 7. Sistema exibe mensagem de sucesso: pessoa salva com sucesso
 
 ### FLUXO ALTERNATIVO
-(Fluxo alternativo)
+- CPF/RG duplicado
+- Sistema valida regra de negócio [RN1](#regras-de-neg%C3%93cio)
+- Sistema exibe mensagem "Já existe uma pessoa com o mesmo CPF/RG cadastrada"
 
-(Passo 1)
-
-(Passo 2)
-
-(Passo 3)
 ### ESTRUTURA DE DADOS
 **PESSOA**
-1. NOME
-2. SEXO
-3. DTNASCIMENTO
-4. CPF
-5. RG
+- NOME
+- SEXO
+- DTNASCIMENTO
+- CPF
+- RG
 
 ### REGRAS DE NEGÓCIO
 
 (**RN1**) Validar o CPF/RG:
 - O sistema não deve cadastrar pessoa se já existir uma com o mesmo CPF e/ou RG
-
-(**RN2**) Validar a duplicidade de curso/ano/disciplina:
-- O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
 
