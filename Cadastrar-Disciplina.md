@@ -21,13 +21,10 @@ Efetuar o cadastro de disciplinas no sistema
 7. Sistema exibe mensagem de sucesso disciplina salva com sucesso
 
 ### FLUXO ALTERNATIVO
-(Fluxo alternativo)
+- Nome da disciplina duplicado
+- Sistema valida regra de negócio RN1
+- Sistema exibe mensagem "Já existe uma disciplina com o mesmo nome"
 
-(Passo 1)
-
-(Passo 2)
-
-(Passo 3)
 ### ESTRUTURA DE DADOS
 **DISCIPLINA**
 1. NOME
