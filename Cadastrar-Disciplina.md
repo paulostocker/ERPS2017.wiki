@@ -27,10 +27,10 @@ Efetuar o cadastro de disciplinas no sistema
 
 ### ESTRUTURA DE DADOS
 **DISCIPLINA**
-1. NOME
-2. SIGLA
-3. CARGAHORARIA
-4. ABREVIACAO 
+- NOME
+- SIGLA
+- CARGAHORARIA
+- ABREVIACAO 
 
 ### REGRAS DE NEGÓCIO
 
