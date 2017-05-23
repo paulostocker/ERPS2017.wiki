@@ -30,7 +30,8 @@ Efetuar o cadastro de alunos no sistema
 (Passo 3)
 ### ESTRUTURA DE DADOS
 **TURMA**
-1. TITULO
+1. MATRICULA
+3. RESPONSAVEL
 2. [PESSOA](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Pessoa)
 
 ### REGRAS DE NEGÓCIO
