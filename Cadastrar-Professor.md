@@ -29,7 +29,7 @@ Efetuar o cadastro de professores no sistema
 
 (Passo 3)
 ### ESTRUTURA DE DADOS
-**TURMA**
+**PROFESSOR**
 1. TITULO
 2. [PESSOA](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Pessoa)
 
