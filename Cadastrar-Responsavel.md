@@ -21,13 +21,12 @@ Efetuar o cadastro de responsavel no sistema
 7. Sistema exibe mensagem de sucesso responsavel salvo com sucesso
 
 ### FLUXO ALTERNATIVO
-(Fluxo alternativo)
 
-(Passo 1)
+- Registro da pessoa/nome responsavel duplicada
+- Sistema valida regra de negócio RN1, RN2
+- RN1: Sistema exibe mensagem "Já existe um responsavel com esse nome"
+- RN2: Sistema exibe mensagem "Já existe um responsavel vinculado a essa pessoa"
 
-(Passo 2)
-
-(Passo 3)
 ### ESTRUTURA DE DADOS
 **RESPONSAVEL**
 1. [PESSOA](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Pessoa)
@@ -36,3 +35,6 @@ Efetuar o cadastro de responsavel no sistema
 
 (**RN1**) Validar a responsavel:
 - O sistema não deve cadastrar responsavel se já existir uma com o mesmo nome
+
+(**RN1**) Validar pessoa:
+- O sistema não deve cadastrar responsavel se já existir um usando essa pessoa
