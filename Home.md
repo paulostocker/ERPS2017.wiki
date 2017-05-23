@@ -2,10 +2,11 @@
 
 ### Cadastros
 
+- [Cadastrar pessoa](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Pessoa)
 - [Cadastrar disciplina](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Disciplina)
-- [Cadastrar professor]()
-- [Cadastrar aluno]()
-- [Cadastrar responsável]()
+- [Cadastrar professor](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Professor)
+- [Cadastrar aluno](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Aluno)
+- [Cadastrar responsável](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Responsavel)
 - [Cadastrar turma](https://github.com/paulostocker/ERPS2017/wiki/Cadastrar-Turma)
 
 ### Acadêmico
