@@ -22,13 +22,11 @@ Efetuar o cadastro de turmas no sistema
 7. Sistema exibe mensagem de sucesso turma salva com sucesso
 
 ### FLUXO ALTERNATIVO
-(Fluxo alternativo)
 
-(Passo 1)
+- Registro da turma duplicada ou curso/ano/disciplina
+- Sistema valida regra de negócio RN1
+- Sistema exibe mensagem "Já existe uma turma com esses dados"
 
-(Passo 2)
-
-(Passo 3)
 ### ESTRUTURA DE DADOS
 **TURMA**
 1. NOME
