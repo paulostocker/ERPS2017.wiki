@@ -1,20 +1,19 @@
 # DESCRIÇÃO
----
 
 Efetua a inclusão do aluno em uma turma.
 
-ATORES
+# ATORES
 ---
 
 Funcionário da secretaria
 
-PRÉ-CONDIÇÕES
+# PRÉ-CONDIÇÕES
 ---
 
 - Cadastrar aluno
 - Cadastrar turma
 
-FLUXO PRINCIPAL
+# FLUXO PRINCIPAL
 ---
 
 1. Usuário acessa a tela de enturmação
@@ -39,7 +38,7 @@ FLUXOS ALTERNATIVOS
 - O sistema exibe mensagem "Limite de turma ultrapassado"
 - O sistema NÃO efetua enturmação
 
-ESTRUTURA DE DADOS
+# ESTRUTURA DE DADOS
 ---
 
 ### ENTURMAÇÃO
@@ -49,7 +48,7 @@ ESTRUTURA DE DADOS
 - DATA
 - FUNCIONÁRIO
 
-REGRAS DE NEGÓCIO
+# REGRAS DE NEGÓCIO
 ---
 
 **(RN1) Validar limite de alunos por turma**
