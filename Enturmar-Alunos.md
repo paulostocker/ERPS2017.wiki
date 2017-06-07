@@ -52,15 +52,15 @@ ESTRUTURA DE DADOS
 REGRAS DE NEGÓCIO
 ---
 
-(RN1) Validar limite de alunos por turma
+**(RN1) Validar limite de alunos por turma**
 
 - Sistema deve consultar o limite de alunos por turma
 - Se o limite for ultrapassado, não permitir enturmação
 
-(RN2) Validar dependências da biblioteca
+**(RN2) Validar dependências da biblioteca**
 
 - Sistema não deve permitir enturmação de alunos que possuem débitos na bibilioteca
 
-(RN3) Validar dependências financeiras
+**(RN3) Validar dependências financeiras**
 
 - Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
