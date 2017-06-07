@@ -16,7 +16,7 @@
 - [Digitar notas das avaliações](https://github.com/paulostocker/ERPS2017/wiki/Digitar-notas-das-Avalia%C3%A7%C3%B5es)
 - [Digitar notas dos trabalhos](https://github.com/paulostocker/ERPS2017/wiki/Digitar-notas-dos-Trabalhos)
 - [Consultar notas](https://github.com/paulostocker/ERPS2017/wiki/Consultar-Notas)
-- [Consultar agenda das avaliações]()
+- [Consultar agenda das avaliações](https://github.com/paulostocker/ERPS2017/wiki/Consultar-agenda-das-avalia%C3%A7%C3%B5es)
 - [Agendar avaliação]()
 ### Financeiro
 
