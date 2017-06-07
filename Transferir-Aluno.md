@@ -1,4 +1,4 @@
-#DESCRIÇÃO
+# DESCRIÇÃO
 
 Transfere o aluno para outra turma
 
@@ -6,7 +6,7 @@ Transfere o aluno para outra turma
 
 Secretaria
 
-#PRÉ-CONDIÇÕES
+# PRÉ-CONDIÇÕES
 
 - Cadastro Aluno
 - Cadastro Turma
@@ -26,13 +26,13 @@ Secretaria
 11. Sistema vai atualizar a tela de transferência
 12. Sistema atualiza o total de alunos matriculados
 
-#FLUXO ALTERNATIVOS
+# FLUXO ALTERNATIVOS
 
 Fluxo alternativo - Após transferência
 
 - Gerar novas mensalidade
 
-#ESTRUTURA DE DADOS
+# ESTRUTURA DE DADOS
 
 ### ENTURMAÇÃO
 
