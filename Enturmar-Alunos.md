@@ -3,18 +3,15 @@
 Efetua a inclusão do aluno em uma turma.
 
 # ATORES
----
 
 Funcionário da secretaria
 
 # PRÉ-CONDIÇÕES
----
 
 - Cadastrar aluno
 - Cadastrar turma
 
 # FLUXO PRINCIPAL
----
 
 1. Usuário acessa a tela de enturmação
 2. Sistema mostra a seleção de turmas (apenas do ano letivo atual)
@@ -31,7 +28,6 @@ Funcionário da secretaria
 13. Sistema atualiza o total de alunos matriculados
 
 FLUXOS ALTERNATIVOS
----
 
 - Passo 8 (Validar limite de alunos por turma)
 - Usuário seleciona mais alunos do que permitido no cadastro da turma
@@ -39,7 +35,6 @@ FLUXOS ALTERNATIVOS
 - O sistema NÃO efetua enturmação
 
 # ESTRUTURA DE DADOS
----
 
 ### ENTURMAÇÃO
 
@@ -49,7 +44,6 @@ FLUXOS ALTERNATIVOS
 - FUNCIONÁRIO
 
 # REGRAS DE NEGÓCIO
----
 
 **(RN1) Validar limite de alunos por turma**
 
