@@ -11,11 +11,11 @@
 
 ### Acadêmico
 
-- [Enturmar aluno]()
-- [Transferir aluno]()
-- [Digitar notas das avaliações]()
-- [Digitar notas dos trabalhos]()
-- [Consultar notas]()
+- [Enturmar aluno](https://github.com/paulostocker/ERPS2017/wiki/Enturmar-Aluno)
+- [Transferir aluno](https://github.com/paulostocker/ERPS2017/wiki/Transferir-Aluno)
+- [Digitar notas das avaliações](https://github.com/paulostocker/ERPS2017/wiki/Digitar-notas-das-Avalia%C3%A7%C3%B5es)
+- [Digitar notas dos trabalhos](https://github.com/paulostocker/ERPS2017/wiki/Digitar-notas-dos-Trabalhos)
+- [Consultar notas](https://github.com/paulostocker/ERPS2017/wiki/Consultar-Notas)
 - [Consultar agenda das avaliações]()
 - [Agendar avaliação]()
 ### Financeiro
