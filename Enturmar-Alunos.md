@@ -1,4 +1,4 @@
-DESCRIÇÃO
+# DESCRIÇÃO
 ---
 
 Efetua a inclusão do aluno em uma turma.
